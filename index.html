@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night Talk Upload｜夜談檔案頻道自用工具</title>
+<style>
+  body { font-family: "PingFang TC", "Microsoft JhengHei", sans-serif; line-height: 1.8; max-width: 760px; margin: 2em auto; padding: 0 1em; color: #222; }
+  h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 1.6em; }
+  a { color: #0b57d0; }
+</style>
+</head>
+<body>
+<h1>Night Talk Upload</h1>
+<p>「Night Talk Upload」是 YouTube 頻道「夜談檔案」（@yetanfiles）的營運者自用的內部工具，不是公開服務，也不開放給其他人註冊或使用。</p>
+
+<h2>這個工具做什麼</h2>
+<p>它協助頻道營運者處理自己頻道的日常上傳與管理工作，功能包括：</p>
+<ul>
+  <li>把完成的影片上傳到自己的 YouTube 頻道，並設定標題、說明、標籤與排程公開時間。</li>
+  <li>設定影片縮圖、管理播放清單。</li>
+  <li>讀取、回覆自己影片下方的留言。</li>
+  <li>讀取自己頻道的 YouTube Analytics 數據（觀看次數、觀看時長、訂閱變化），用來調整之後的選題與製作方式。</li>
+</ul>
+
+<h2>給誰用</h2>
+<p>只給頻道營運者本人使用。工具在本機以指令列程式執行，沒有對外開放的登入介面，也沒有其他使用者。</p>
+
+<h2>為什麼需要 YouTube 權限</h2>
+<p>為了完成上面那些工作，這個工具透過 Google OAuth 向營運者本人的 Google 帳號請求以下權限，存取範圍只限營運者自己的頻道：</p>
+<ul>
+  <li><strong>youtube.upload</strong>：上傳影片與縮圖到自己的頻道。</li>
+  <li><strong>youtube</strong>：管理自己頻道的影片、播放清單與頻道資料。</li>
+  <li><strong>youtube.force-ssl</strong>：讀取與回覆自己影片的留言。</li>
+  <li><strong>yt-analytics.readonly</strong>：唯讀自己頻道的 Analytics 數據。</li>
+</ul>
+
+<h2>隱私政策</h2>
+<p>本工具如何處理 Google 使用者資料，請見<a href="privacy.html">隱私政策</a>。</p>
+
+<p style="color:#666; font-size:0.9em;">聯絡方式：yetanfiles@muse.ai</p>
+</body>
+</html>
